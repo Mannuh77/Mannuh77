@@ -11,16 +11,19 @@ Deploying and supporting AV & Customer Experience Systems (Q-SYS, Digital Signag
 Building secure, scalable web applications for public and private sector use
 Enhancing system integrations & automation for better operational efficiency
 Training users and organizations on ICT systems and digital tools
+
 🌱 Currently Learning & Exploring
 Advanced Q-SYS AV integrations & automation
 Cloud Infrastructure & DevOps (AWS, CI/CD, containerization)
 Scalable backend architectures with Node.js & Laravel
 Cybersecurity best practices for enterprise systems
+
 👯 Open to Collaborate On
 ICT Infrastructure & Network Deployment Projects
 Web & Software Development (especially civic tech & public systems)
 Research & Data-Driven Projects
 Digital Skills Training & Youth Empowerment Programs
+
 🧠 Ask Me About
 Network Engineering (LAN/WAN, VPNs, Cisco Devices)
 Windows Server, Active Directory & Microsoft 365
@@ -28,6 +31,7 @@ Full Stack Development (PHP, JavaScript, React, MySQL)
 Q-SYS, Digital Signage & Customer Experience Platforms
 IT Support, System Troubleshooting & Cybersecurity
 Data Analysis & Visualization
+
 🏆 Key Achievements
 Trained 300+ youth in digital skills under Ajira Program
 Improved network performance by 30% at Lifecare Hospitals
@@ -72,6 +76,7 @@ Ajira Digital (Cybersecurity, Digital Marketing, Graphics Design)
 Udemy – Advanced Data Analysis with Excel
 USAID – Business Administration
 BrighterMonday – Soft Skills
+
 📫 Let’s Connect
 🌐 https://emanuelkimindu.netlify.app/
 💼 https://linkedin.com/in/emanuel-kimindu
