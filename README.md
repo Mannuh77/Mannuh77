@@ -1,58 +1,82 @@
-## Hi there 👋 I'm Emanuel Kimindu
+💼 About Me
 
-🎯 ICT Field Service Specialist – Q-SYS @ Riana Group  
-💻 Full Stack Developer | Network & Systems Administrator | Digital Trainer  
-🌍 Passionate about using tech to solve real-world challenges across Africa
+I am a versatile ICT Specialist with hands-on experience in network engineering, Windows Server administration, full-stack development, and customer experience systems.
 
----
+Currently working as an ICT Field Service Specialist (MAREZI.CO) at Riana Group, I deploy and manage enterprise solutions such as Queue Management Systems (QMS),VQMS, Digital Signage, Feedback Systems, and Appointment Platforms across Kenya.
 
-### 🔭 I’m currently working on:
-- Deploying AV & Control Systems (QMS, Digital Signage, Feedback Platforms) across Kenya
-- Building secure, user-friendly web platforms for public service delivery
-- Empowering youth through Ajira Digital Training in Web Dev, Data Analysis & Graphic Design
+I thrive in environments where technology meets real-world impact—improving service delivery, optimizing systems, and empowering users through training and innovation.
 
-### 🌱 I’m currently learning:
-- Advanced AV integrations with Q-SYS
-- Cloud infrastructure and DevOps best practices
-- Scalable backend systems with Node.js and Laravel
+🚀 What I’m Currently Working On
+Deploying and supporting AV & Customer Experience Systems (Q-SYS, Digital Signage, QMS)
+Building secure, scalable web applications for public and private sector use
+Enhancing system integrations & automation for better operational efficiency
+Training users and organizations on ICT systems and digital tools
+🌱 Currently Learning & Exploring
+Advanced Q-SYS AV integrations & automation
+Cloud Infrastructure & DevOps (AWS, CI/CD, containerization)
+Scalable backend architectures with Node.js & Laravel
+Cybersecurity best practices for enterprise systems
+👯 Open to Collaborate On
+ICT Infrastructure & Network Deployment Projects
+Web & Software Development (especially civic tech & public systems)
+Research & Data-Driven Projects
+Digital Skills Training & Youth Empowerment Programs
+🧠 Ask Me About
+Network Engineering (LAN/WAN, VPNs, Cisco Devices)
+Windows Server, Active Directory & Microsoft 365
+Full Stack Development (PHP, JavaScript, React, MySQL)
+Q-SYS, Digital Signage & Customer Experience Platforms
+IT Support, System Troubleshooting & Cybersecurity
+Data Analysis & Visualization
+🏆 Key Achievements
+Trained 300+ youth in digital skills under Ajira Program
+Improved network performance by 30% at Lifecare Hospitals
+Successfully deployed QMS & digital systems across multiple sectors
+Led a NACOSTI-licensed research project on agricultural adoption
+Built systems improving transparency & service delivery in government services
+📂 Featured Projects
+🔹 CDF Mkononi Desktop Application
 
-### 👯 I’m looking to collaborate on:
-- ICT Field Service & Support Projects
-- Web & Software Development for social impact
-- Digital Training & Youth Empowerment Initiatives
+A platform enabling citizens to access bursaries, jobs, and tenders with transparency and real-time tracking.
+🛠️ Tech: HTML, CSS, JS, PHP, SQL, Bootstrap, REST APIs
+🔗 https://github.com/Mannuh77/cdfmkononi_site.git
 
-### 🤔 I’m looking for help with:
-- Expanding inclusive tech opportunities in underserved communities
-- Building open-source tools for civic engagement and education
+🔹 Kibwezi West Bursary Application System
 
-### 💬 Ask me about:
-- Network Administration | AV Systems | Microsoft 365 | Web Development  
-- ICT Training | IT Security | Systems Support | Data Analysis
+A web-based solution for online bursary applications and tracking, improving efficiency and accountability.
+🛠️ Tech: HTML, CSS, JS, PHP, SQL
+🔗 https://github.com/Mannuh77/BursaryApplicationSystem.git
 
-### 📫 How to reach me:
-- 🌐 [emanuelkimindu.netlify.app](https://emanuelkimindu.netlify.app)
-- 💼 [LinkedIn](https://linkedin.com/in/emanuelkimindu)
-- 📧 peterkimindu2@gmail.com
+🔹 Personal Portfolio
 
-### ⚡ Fun fact:
-I’ve trained over **300 youth** in digital skills—and I believe the next tech revolution in Africa will be *community-powered*.
+🌐 https://emanuelkimindu.netlify.app/
 
----
+🛠️ Tech Stack & Tools
 
-### 🛠️ Tech Stack & Tools
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+Languages & Frameworks:
+HTML | CSS | JavaScript | PHP | Python | React
 
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+Systems & Networking:
+Windows Server 2022 | Active Directory | Cisco Networking | VPN | DNS | DHCP
 
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+Database & Data Tools:
+MySQL | Advanced Excel | Kobo Toolbox
 
-![Windows Server](https://img.shields.io/badge/-Windows%20Server-0078D6?style=flat&logo=windows&logoColor=white)
-![Cisco](https://img.shields.io/badge/-Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white)
+Other Tools:
+Git | REST APIs | Microsoft 365 | Photoshop | Illustrator | Canva
 
----
+🎓 Certifications
+Cisco Certified (Networking, Routing, Device Configuration, Data Science)
+CompTIA A+ (Alison)
+Ajira Digital (Cybersecurity, Digital Marketing, Graphics Design)
+Udemy – Advanced Data Analysis with Excel
+USAID – Business Administration
+BrighterMonday – Soft Skills
+📫 Let’s Connect
+🌐 https://emanuelkimindu.netlify.app/
+💼 https://linkedin.com/in/emanuel-kimindu
+📧 peterkimindu2@gmail.com
+📞 +254 741 999 159
+⚡ Fun Fact
 
-Thanks for stopping by! Let’s build impactful, tech-driven solutions for Africa’s future 🌍
+I strongly believe Africa’s next tech revolution will be community-driven, and I’m actively contributing by building solutions and training the next generation of innovators.
